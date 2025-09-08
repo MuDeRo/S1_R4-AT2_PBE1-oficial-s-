@@ -1,0 +1,17 @@
+[
+    {
+        "id":1,
+        "nome":"Murilo Reis Santiago",
+        "email": "mumu.santiago@gmail.com"
+    },
+    {
+        "id":2,
+        "nome":"João Marcos",
+        "email": "jo.marcos@gmail.com"
+    },
+    {
+        "id":3,
+        "nome":"Nicodemos Mazieiro",
+        "email": "nico.mazi@gmail.com"
+    }
+]

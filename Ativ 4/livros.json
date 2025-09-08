@@ -1,0 +1,27 @@
+[
+    {
+        "id":1,
+        "titulo":"O amor Falso",
+        "autor": "Carlos Alberto Torres",
+        "ano": 2000
+    },
+    {
+        "id":2,
+        "titulo":"Cartas Nunca Enviadas",
+        "autor": "Murilo Demori Rodrigues & Eduardo Henrique Oliveira",
+        "ano": 2026
+    },
+    {
+        "id":3,
+        "titulo":"O desprezo da ajuda com o desinteresse alheio",
+        "autor": "Renan Miazzo",
+        "ano": 1976
+        
+    },
+    {
+        "id":4,
+        "titulo":"Como  não se tornar uma pessoa inprodutiva",
+        "autor": "Hamilton Rodrigues",
+        "ano": 2024
+    }
+]
